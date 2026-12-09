@@ -23,7 +23,7 @@
 | Ayush Agrawal | `<roll>` | [@Ayush-Agrawal673](https://github.com/Ayush-Agrawal673) | Sync lead: `clock.js`, `driftLoop.js`, `player.js`, drift meter, autoplay handling |
 | Aryan | `<roll>` | [@Aryan-222005](https://github.com/Aryan-222005) | Realtime backend: room manager, playback state machine, track-end timers, versioning |
 | Ayushi Bansal | `<roll>` | [@Ayushibansal805](https://github.com/Ayushibansal805) | Queue and social: queue ops, votes, vote-skip, chat, reactions, roles |
-| Ayush Agrawal | `<roll>` | [@ayushagrawalgla](https://github.com/ayushagrawalgla) | Frontend: Home, Room UI, Profile, responsive layout, design system |
+| Ayush Agrawal | `<2415800024>` | [@ayushagrawalgla](https://github.com/ayushagrawalgla) | Frontend: Home, Room UI, Profile, responsive layout, design system |
 | Ayushi Sharma | `<roll>` | [@Ayushi536](https://github.com/Ayushi536) | Library and security: models, seed, admin upload, range streaming, auth, `MUSIC.md` |
 
 ## Live Links
